@@ -16,7 +16,7 @@ function App() {
 
   return (
       <>
-     <BrowserRouter>
+     <BrowserRouter basename="/SPA_Website">
      <Navbar/>
      <Routes>
           <Route path='/' element={<Home/>}/>

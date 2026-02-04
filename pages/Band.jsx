@@ -1,4 +1,5 @@
 import React from "react";
+import bandmemberImage from "../src/assets/bandmember.jpg";
 
 function Band () {
     return(
@@ -11,7 +12,7 @@ function Band () {
     <div className="col-sm-4">
       <p className="text-center"><strong>Name</strong></p><br/>
       <a href="#demo" data-toggle="collapse">
-        <img src="../src/assets/bandmember.jpg" className="img-circle person" alt="Random Name" width="255" height="255"/>
+        <img src={bandmemberImage} className="img-circle person" alt="Random Name" width="255" height="255"/>
       </a>
       <div id="demo" className="collapse">
         <p>Guitarist and Lead Vocalist</p>
@@ -22,7 +23,7 @@ function Band () {
     <div className="col-sm-4">
       <p className="text-center"><strong>Name</strong></p><br />
       <a href="#demo2" data-toggle="collapse"/>
-        <img src="../src/assets/bandmember.jpg" className="img-circle person" alt="Random Name" width="255" height="255"/>
+        <img src={bandmemberImage} className="img-circle person" alt="Random Name" width="255" height="255"/>
  
       <div id="demo2" className="collapse">
         <p>Drummer</p>
@@ -33,7 +34,7 @@ function Band () {
     <div className="col-sm-4">
       <p className="text-center"><strong>Name</strong></p><br />
       <a href="#demo3" data-toggle="collapse">
-        <img src="../src/assets/bandmember.jpg" className="img-circle person" alt="Random Name" width="255" height="255"/>
+        <img src={bandmemberImage} className="img-circle person" alt="Random Name" width="255" height="255"/>
       </a>
       <div id="demo3" className="collapse">
         <p>Bass player</p>

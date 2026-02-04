@@ -1,4 +1,8 @@
 import React from "react";
+import nyImage from "../src/assets/ny.jpg";
+import chicagoImage from "../src/assets/chicago.jpg";
+import laImage from "../src/assets/la.jpg";
+
 function Home(){
     return(
         <div id="myCarousel" className="carousel slide" data-ride="carousel">
@@ -12,7 +16,7 @@ function Home(){
    
     <div className="carousel-inner" role="listbox">
       <div className="item active">
-        <img src="../src/assets/ny.jpg" alt="New York" width="1200" height="700"/>
+        <img src={nyImage} alt="New York" width="1200" height="700"/>
         <div className="carousel-caption">
           <h3>New York</h3>
           <p>The atmosphere in New York is lorem ipsum.</p>
@@ -20,7 +24,7 @@ function Home(){
       </div>
 
       <div className="item">
-        <img src="../src/assets/chicago.jpg" alt="Chicago" width="1200" height="700"/>
+        <img src={chicagoImage} alt="Chicago" width="1200" height="700"/>
         <div className="carousel-caption">
           <h3>Chicago</h3>
           <p>Thank you, Chicago - A night we won't forget.</p>
@@ -28,7 +32,7 @@ function Home(){
       </div>
     
       <div className="item">
-        <img src="../src/assets/la.jpg" alt="Los Angeles" width="1200" height="700"/>
+        <img src={laImage} alt="Los Angeles" width="1200" height="700"/>
         <div className="carousel-caption">
           <h3>LA</h3>
           <p>Even though the traffic was a mess, we had the best time playing at Venice Beach!</p>

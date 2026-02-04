@@ -1,4 +1,7 @@
 import React from 'react'
+import parisImage from "../src/assets/paris.jpg";
+import newyorkImage from "../src/assets/newyork.jpg";
+import sanfranImage from "../src/assets/sanfran.jpg";
 
 function Tour() {
   return (
@@ -15,7 +18,7 @@ function Tour() {
     <div className="row text-center">
       <div className="col-sm-4">
         <div className="thumbnail">
-          <img src="../src/assets/paris.jpg" alt="Paris" width="400" height="300"/>
+          <img src={parisImage} alt="Paris" width="400" height="300"/>
           <p><strong>Paris</strong></p>
           <p>Friday 27 November 2015</p>
           <button className="btn" data-toggle="modal" data-target="#myModal">Buy Tickets</button>
@@ -23,7 +26,7 @@ function Tour() {
       </div>
       <div className="col-sm-4">
         <div className="thumbnail">
-          <img src="../src/assets/newyork.jpg" alt="New York" width="400" height="300"/>
+          <img src={newyorkImage} alt="New York" width="400" height="300"/>
           <p><strong>New York</strong></p>
           <p>Saturday 28 November 2015</p>
           <button className="btn" data-toggle="modal" data-target="#myModal">Buy Tickets</button>
@@ -31,7 +34,7 @@ function Tour() {
       </div>
       <div className="col-sm-4">
         <div className="thumbnail">
-          <img src="../src/assets/sanfran.jpg" alt="San Francisco" width="400" height="300"/>
+          <img src={sanfranImage} alt="San Francisco" width="400" height="300"/>
           <p><strong>San Francisco</strong></p>
           <p>Sunday 29 November 2015</p>
           <button className="btn" data-toggle="modal" data-target="#myModal">Buy Tickets</button>

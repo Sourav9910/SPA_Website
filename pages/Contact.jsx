@@ -1,4 +1,5 @@
 import React from "react";
+import mapImage from "../src/assets/map.jpg";
 
 function Contact(){
 
@@ -58,7 +59,7 @@ function Contact(){
       </div>
       
       
-      <img src="../src/assets/map.jpg" className="img-responsive" style={{width:"100%"}}/>
+      <img src={mapImage} className="img-responsive" style={{width:"100%"}}/>
     
       </>
     )
